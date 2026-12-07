@@ -1,0 +1,8 @@
+services:
+  mcp-server:
+    build: .                 # build from ./Dockerfile
+    image: mcp-server
+    container_name: mcp-server
+    ports:
+      - "8000:8000"          # HOST:CONTAINER
+    restart: unless-stopped
