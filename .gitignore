@@ -10,3 +10,6 @@ AI Development Team
 Test
 *.pyc
 mcp-docker-class
+
+mcp-server/
+xander-bot/
